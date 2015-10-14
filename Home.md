@@ -1,9 +1,11 @@
-Welcome to the openchallenge wiki!
+Welcome to the OpenChallenge wiki!
 
-To understand the workflow around creating and managing tournaments, check this out.
+OpenChallenge is an open-source tournament and user management system that supports a boatload of neat features.
 
-Want to know specifically what everything is? Check here.
+To understand the workflow around creating and managing tournaments, [check this out](https://github.com/seiyria/openchallenge/wiki/Workflow).
 
-Confused by some of the tournament options? Check out the in-depth docs on each option.
+Want to know specifically what everything is? [See the glossary](https://github.com/seiyria/openchallenge/wiki/Glossary).
 
-Want to learn some cool search/filter tricks? Check this out!
+Confused by some of the tournament options? [All of the options are documented](https://github.com/seiyria/openchallenge/wiki/Tournament-Options).
+
+Want to learn some cool search/filter tricks? [There's a few](https://github.com/seiyria/openchallenge/wiki/Searching)!
