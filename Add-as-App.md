@@ -1,0 +1,1 @@
+Want to use this on the go? Not sure where to get the app? There isn't actually an app! However, you can follow [these instructions](http://www.howtogeek.com/196087/how-to-add-websites-to-the-home-screen-on-any-smartphone-or-tablet/) to make one!
