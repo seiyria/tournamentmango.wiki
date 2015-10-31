@@ -1,4 +1,4 @@
-OpenChallenge currently only supports two scoring functions: Simple and ELL.
+TournamentMango currently only supports two scoring functions: Simple and ELL.
 
 # Simple
 Simple scoring is, well, simple. It's calculated like so: `(wins - losses)`.
